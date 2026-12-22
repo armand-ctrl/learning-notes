@@ -1,1 +1,0 @@
-![](../Assets/Pasted%20image%2020261223063452.png)
