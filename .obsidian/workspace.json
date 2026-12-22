@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Step 1/cek cekcek.md",
+                "file": "Assets/cek.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "cek cekcek"
+              "title": "cek"
             }
           }
         ]
@@ -186,9 +186,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e33ac3568a02210f",
+  "active": "7f64558e3c4bf976",
   "lastOpenFiles": [
-    "cek cek cek.md",
-    "Step 1/cek cekcek.md"
+    "Step 1/cek cekcek.md",
+    "Assets/cek.md",
+    "cek cek cek.md"
   ]
 }
